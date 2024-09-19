@@ -31,6 +31,8 @@ SvelteKit is de toolkit die je nodig hebt om volledige apps te bouwen met Svelte
 1. Minder boilerplate: Svelte’s syntax is eenvoudiger en vereist minder code om dezelfde dingen te doen als in React.
 1. Eenvoudigere reactiviteit: Reactieve updates zijn ingebouwd zonder complexe state management-systemen.
 
+### Svelte project opzetten voor de squadpage
+Met behulp van de bovenstaande instructiegids heb ik een Svelte-project voor het team opgezet. Daarnaast heb ik ervoor gezorgd dat de database van Directus is gekoppeld aan ons Svelte-project. Dit heb ik gerealiseerd door een fetch-json.js bestand in de lib-map te plaatsen, waarin ik ervoor zorg dat de gegevens correct worden ingeladen. Verder heb ik een +page.server.js bestand gemaakt waarin de API-link is opgenomen en waarin de personen worden gerenderd.
 
 ## Week 2
 
