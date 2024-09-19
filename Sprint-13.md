@@ -38,6 +38,8 @@ Met behulp van de bovenstaande instructiegids heb ik een Svelte-project voor het
 
 Ik ben de eerste helft van de week bezig geweest met mijn profiel kaartje ik had de setup geïnstalleerd en had een schets gemaakt van de site hoe het eruit moet zien. Daarnaast hadden we afgesproken met het team dat deze week 3 mensen aan hun profiel kaartje gingen en werken en de andere 2 aan de squad page, ik hielp overigens mijn team genoten nog wel als ze problemen hadden.
 
+https://profilecard-sable.vercel.app/
+
 ### We <3 Web ~ Vasilis
 Vrijdag kregen we een presentatie van Vasilis. In deze presentatie ging het over de toegankelijkheid van websites en het creëren van unieke webervaringen. Hij vertelde dat hij het huidige web ontzettend saai vindt en dat wij, als jonge generatie, de kracht en creativiteit hebben om dit te veranderen. Hij moedigde ons aan om buiten de gebaande paden te denken en zoveel mogelijk interessante en toegankelijke interacties op onze websites te bouwen.
 
@@ -48,6 +50,8 @@ Vasilis deelde ook zijn ervaringen met mensen met een handicap, zoals blinden. H
 MosCow & Poker 
 Tijdens het college van maandag hebben we geleerd hoe je de moeilijkheidsgraad van een taak kunt beoordelen en hoeveel tijd je ervoor nodig hebt. Daarnaast hebben we het MoSCoW-principe behandeld. Met dit principe kun je bepalen welke taken essentieel zijn en welke minder belangrijk. Na het college hebben we met onze teamgenoten het projectbord doorgenomen. We hebben elke taak opnieuw beoordeeld en de juiste tags toegevoegd aan elke taak.
 
+https://github.com/users/DamianR2004/projects/9/views/1
+
 
 ### Hoe lever je een project op?
 Refactored Code: gestructureerde code (conventies), semantiek, geen commented code, geen console.log(), goede tabs.
@@ -55,3 +59,5 @@ Refactored Code: gestructureerde code (conventies), semantiek, geen commented co
 Readme.md: Kenmerken, live link, screenshot(s?), Instructies (uitleg over het gebruik), Installatiehandleiding, CMS Uitleg, Huisstijl (of waar die te vinden is), bijdragen? (hints voor volgene dev-teams), gebruikte bronnen, badges met gebruikte technologie,
  
 Live zetten: Github pages, Vercel, Netlify, on render
+
+https://your-tribe-for-life-squad-page-nu.vercel.app/
