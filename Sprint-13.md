@@ -13,7 +13,7 @@
 ### Hoe werkt de basis installatie van een svelte kit
 Stappen plan
 1. Installeer node
-1. Creëer een node projet ‘npm create svelte@latest my-svelte-app'
+1. Creëer een node projet ‘npm create svelte@latest'
 1. Kies een project template
 1. Type npm install 
 1. Run je programma met 'npm run dev -- --open'
